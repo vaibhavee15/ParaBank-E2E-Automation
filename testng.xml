@@ -1,0 +1,13 @@
+<suite name="ParaBankE2ETests">
+    <test name="AllTests">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.RegistrationTest"/>
+            <class name="tests.TransferFundsTest"/>
+            <class name="tests.BillPayTest"/>
+            <class name="tests.RequestLoanTest"/>
+            <class name="tests.FindTransactionsTest"/>
+            <class name="tests.UpdateContactInfoTest"/>
+        </classes>
+    </test>
+</suite>
