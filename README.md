@@ -1,0 +1,1 @@
+ParaBank is a demo online banking website used for testing automation and QA practices. It allows users to register, log in, manage accounts, transfer funds, pay bills, request loans, and view transaction history. The application is commonly used for Selenium and end to end automation testing practice.
